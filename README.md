@@ -54,8 +54,8 @@ São as ferramentas usadas no RESENHA HUB, com o código escrito por IA. A lista
 
 **Concluídos**
 
-- [x] Claude Code 101, Claude Code in action, Claude Platform 101 e Tool use with the Messages API, Anthropic (dezembro de 2026)
-- [x] Nano Course de Cybersecurity, FIAP (120 horas)
+- [x] Claude Code 101, Claude Code in action, Claude Platform 101 e Tool use with the Messages API, Anthropic
+- [x] Nano Course de Cybersecurity, FIAP
 - [x] Networking Basics, Cisco
 - [x] Computer Hardware Basics, Cisco
 
