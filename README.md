@@ -23,7 +23,11 @@ Trabalho com risco no mundo físico e estudo risco no mundo digital. Algumas per
 
 #### [`> RESENHA HUB`](https://resenhahub.com.br)
 
-<a href="https://resenhahub.com.br"><img src="./assets/resenha-hub.png" width="100%" alt="RESENHA HUB, do lobby ao placar: telas de agenda, resultado e ranking" /></a>
+<a href="https://resenhahub.com.br"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/guilhermeaugustosl-br/guilhermeaugustosl-br/main/assets/resenha-hub.png" />
+<source type="image/avif" srcset="https://raw.githubusercontent.com/guilhermeaugustosl-br/guilhermeaugustosl-br/main/assets/resenha-hub-demo.avif" />
+<img src="./assets/resenha-hub.png" width="100%" alt="RESENHA HUB em uso: marcar horário na agenda, sortear times, tela de vitória e ranking" />
+</picture></a>
 
 Plataforma web que organiza as partidas de Counter-Strike 2 de uma comunidade de jogadores. É um projeto pessoal, no ar desde dezembro de 2026 e em evolução. O acesso é por convite e o código é privado.
 
