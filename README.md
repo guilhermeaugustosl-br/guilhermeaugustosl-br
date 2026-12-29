@@ -12,6 +12,8 @@ Também sou Líder de Riscos em uma central de operações, onde acompanho a equ
 
 #### [`> RESENHA HUB`](https://resenhahub.com.br)
 
+<a href="https://resenhahub.com.br"><img src="./assets/resenha-hub.png" width="100%" alt="RESENHA HUB, do lobby ao placar: telas de agenda, resultado e ranking" /></a>
+
 Plataforma web que organiza as partidas de Counter-Strike 2 de uma comunidade de jogadores. É um projeto pessoal, no ar desde dezembro de 2026 e em evolução. O acesso é por convite e o código é privado.
 
 - **Produto:** lobbies com check-in, balanceamento de times, draft, veto de mapas, agenda, ranking e estatísticas
